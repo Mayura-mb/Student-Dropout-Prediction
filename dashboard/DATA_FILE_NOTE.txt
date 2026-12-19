@@ -1,0 +1,1 @@
+The cleaned_student_data.csv file in this folder is a runtime copy used by the existing Streamlit application pages. The main analysis copy is in ../01_Dataset/cleaned_student_data.csv. Keep both files in place unless the application paths are updated together.
